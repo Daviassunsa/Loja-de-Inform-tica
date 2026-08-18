@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nome": "Mouse Gamer RGB",
+    "categoria": "Periféricos",
+    "preco": 89.9,
+    "quantidade": 25,
+    "descricao": "Mouse óptico com iluminação RGB e 6 botões programáveis"
+  },
+  {
+    "id": 2,
+    "nome": "Teclado Mecânico",
+    "categoria": "Periféricos",
+    "preco": 249.9,
+    "quantidade": 15,
+    "descricao": "Teclado mecânico switch blue, ABNT2"
+  },
+  {
+    "id": 3,
+    "nome": "SSD 480GB",
+    "categoria": "Armazenamento",
+    "preco": 199.0,
+    "quantidade": 40,
+    "descricao": "SSD SATA III 480GB, leitura até 550MB/s"
+  }
+]

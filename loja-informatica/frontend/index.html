@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja de Informática</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="topo-conteudo">
+      <span class="logo">🖥️ Loja de Informática</span>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="painel">
+      <h1>Cadastrar novo produto</h1>
+      <form id="form-produto" class="form-produto">
+        <div class="campo">
+          <label for="nome">Nome*</label>
+          <input type="text" id="nome" name="nome" required placeholder="Ex: Placa de vídeo RTX">
+        </div>
+
+        <div class="campo">
+          <label for="categoria">Categoria</label>
+          <input type="text" id="categoria" name="categoria" placeholder="Ex: Hardware">
+        </div>
+
+        <div class="linha">
+          <div class="campo">
+            <label for="preco">Preço (R$)*</label>
+            <input type="number" id="preco" name="preco" min="0" step="0.01" required placeholder="0,00">
+          </div>
+
+          <div class="campo">
+            <label for="quantidade">Quantidade*</label>
+            <input type="number" id="quantidade" name="quantidade" min="0" step="1" required placeholder="0">
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="descricao">Descrição</label>
+          <textarea id="descricao" name="descricao" rows="3" placeholder="Detalhes do produto"></textarea>
+        </div>
+
+        <button type="submit" class="botao-primario">Cadastrar produto</button>
+        <p id="mensagem-form" class="mensagem"></p>
+      </form>
+    </section>
+
+    <section class="painel">
+      <div class="cabecalho-lista">
+        <h1>Produtos cadastrados</h1>
+        <button id="btn-atualizar" class="botao-secundario" type="button">Atualizar lista</button>
+      </div>
+
+      <p id="mensagem-lista" class="mensagem"></p>
+
+      <div id="lista-produtos" class="lista-produtos"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
